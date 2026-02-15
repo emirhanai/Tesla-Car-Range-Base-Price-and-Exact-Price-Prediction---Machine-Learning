@@ -1,3 +1,10 @@
+Disclaimer and Personal Statements of Tech Transfers from USA to PRC!
+
+U.S. EAR restricts AI exports (e.g., model weights >10^25 FLOP, ECCN 4E091) to PRC/Entity List.
+Check license needs: bis.doc.gov/ear. Report issues to compliance.
+
+Even if not controlled, I protest unauthorized sharing—protect U.S. security, in accordance with my rights to 1st Amendment.
+
 # **Tesla Car Range, Base Price and Exact Price Prediction - Machine Learning**
 Tesla is a car brand. I have implemented a machine learning software that includes various car models and versions that Tesla has produced. This software based on multiple regression principles;
 
@@ -35,4 +42,5 @@ Official Website: **[https://www.emirhanbulut.com.tr][OfficialWebSite]**
 [OfficialWebSite]: https://www.emirhanbulut.com.tr
 
 [DataSource]: https://www.solarreviews.com/blog/how-much-do-teslas-electric-vehicles-cost
+
 
